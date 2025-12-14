@@ -1,0 +1,22 @@
+Fuel	marginal_costs	min_up_time	min_down_time	ramp_limit_up	ramp_limit_down	p_min_pu	up_time_before	start_up_cost	committable	p_max_pu
+Biomass	44	394	276	3.965	3.965	35.7	0	38	TRUE	73
+Energy storage	80	394	276	3.965	3.965	35.7	0	38	TRUE	100
+Fossil Brown coal/Lignite	0.794613636	106.9	63	14.37	14.37	28.9	0	20	TRUE	100
+Fossil Coal-derived gas	0.794613636	106.9	63	14.37	14.37	28.9	0	20	TRUE	100
+Fossil Gas	1.558159091	106.9	63	14.37	14.37	28.9	0	20	TRUE	100
+Fossil Hard coal	0.794613636	394	276	3.965	3.965	35.7	0	38	TRUE	100
+Fossil Oil	3.392613636	225	195	10.2	10.6	33.3	0	16	TRUE	100
+Fossil Oil shale	3.392613636	225	195	10.2	10.6	33.3	0	16	TRUE	100
+Fossil Peat	3.392613636	225	195	10.2	10.6	33.3	0	16	TRUE	100
+Geothermal	0	0	0	999	999	0	0	0	FALSE	100
+Hydro Pumped Storage	0	0	0	999	999	0	0	0	FALSE	100
+Hydro Run-of-river and poundage	0	0	0	999	999	0	0	0	FALSE	100
+Hydro Water Reservoir	0	0	0	999	999	0	0	0	FALSE	100
+Marine	0	0	0	999	999	0	0	0	FALSE	100
+Nuclear	0.5	600	600	0.05	0.05	45	0	30	TRUE	53
+Other	3.392613636	225	195	10.2	10.6	33.3	0	16	TRUE	100
+Other renewable	0	0	0	999	999	0	0	0	FALSE	100
+Solar	0	0	0	999	999	0	0	0	FALSE	100
+Waste	0	0	0	999	999	0	0	0	FALSE	36
+Wind Offshore	0	0	0	999	999	0	0	0	FALSE	100
+Wind Onshore	0	0	0	999	999	0	0	0	FALSE	100
